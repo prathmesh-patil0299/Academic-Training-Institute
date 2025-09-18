@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Programming Courses | Academic Training Institute</title>
+  
+  <style>
+    /* Reset and General */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+
+    body {
+      background-color: #3AAFA9;
+      color: gray;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .navbar {
+      background-color: #2B7A78;
+      padding: 20px 0;
+    }
+
+    .logo {
+      background-color: #fff;
+      border-radius: 30px;
+      padding: 8px 16px;
+      color: #000;
+      font-size: 1.8rem;
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      background-color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      padding: 8px 16px;
+      color: black;
+      font-size: 1.6rem;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #e0f0ff;
+      color: #0066cc;
+    }
+
+    .course-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 20px auto;
+    }
+
+    .course-box {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .course-box img {
+      width: 60px;
+      height: 60px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    h2, h3 {
+      color: #0077cc;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #2B7A78;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #205c5a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Academic Training Institute</h1>
+      <nav class="nav-links">
+        <a href="Home.html">Home</a>
+        <a href="course.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="Certification.html">Certification</a>
+        <a href="fees.php">Fees</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Course Content -->
+  <div class="course-container">
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java">
+      <h3>Java</h3>
+      <p><strong>Fees:</strong> 8,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Object-Oriented Programming</li>
+        <li>Industry-level Java Projects</li>
+        <li>Android App Development Basics</li>
+      </ul>
+      <button onclick="openRegistrationForm('Java')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/c-programming.png" alt="C">
+      <h3>C</h3>
+      <p><strong>Fees:</strong> 5,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Strong Foundation of Programming Logic</li>
+        <li>Memory Management and Pointers</li>
+        <li>Fast Code Execution</li>
+      </ul>
+      <button onclick="openRegistrationForm('C')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++">
+      <h3>C++</h3>
+      <p><strong>Fees:</strong> 5,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>OOP Concepts</li>
+        <li>Data Structures & Algorithms</li>
+        <li>Competitive Programming</li>
+      </ul>
+      <button onclick="openRegistrationForm('C++')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML & CSS">
+      <h3>HTML & CSS</h3>
+      <p><strong>Fees:</strong> 5,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Web Page Design</li>
+        <li>Responsive Layouts</li>
+        <li>Frontend Basics</li>
+      </ul>
+      <button onclick="openRegistrationForm('HTML & CSS')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/python--v1.png" alt="Python">
+      <h3>Python</h3>
+      <p><strong>Fees:</strong> 8,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Easy Syntax</li>
+        <li>Used in Data Science and AI</li>
+        <li>Large Community Support</li>
+      </ul>
+      <button onclick="openRegistrationForm('Python')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/javascript--v1.png" alt="JavaScript">
+      <h3>JavaScript</h3>
+      <p><strong>Fees:</strong> 9,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Frontend Interactivity</li>
+        <li>DOM Manipulation</li>
+        <li>Works with all Browsers</li>
+      </ul>
+      <button onclick="openRegistrationForm('JavaScript')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/officel/48/000000/php-logo.png" alt="PHP">
+      <h3>PHP</h3>
+      <p><strong>Fees:</strong> 7,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Server-side Web Development</li>
+        <li>Works with MySQL</li>
+        <li>Simple and Open-source</li>
+      </ul>
+      <button onclick="openRegistrationForm('PHP')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/ios-filled/50/000000/sql.png" alt="SQL">
+      <h3>SQL</h3>
+      <p><strong>Fees:</strong> 5,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>Database Querying</li>
+        <li>Table Design & Management</li>
+        <li>Data Manipulation</li>
+      </ul>
+      <button onclick="openRegistrationForm('SQL')">Register</button>
+    </div>
+
+    <div class="course-box">
+      <img src="https://img.icons8.com/color/48/000000/swift.png" alt="Swift">
+      <h3>Swift</h3>
+      <p><strong>Fees:</strong> 6,000</p>
+      <p><strong>Benefits:</strong></p>
+      <ul>
+        <li>iOS App Development</li>
+        <li>Modern Language Features</li>
+        <li>Safe and Fast</li>
+      </ul>
+      <button onclick="openRegistrationForm('Swift')">Register</button>
+    </div>
+  </div>
+
+  <script>
+    function openRegistrationForm(courseName) {
+      window.location.href = `registration.html?course=${encodeURIComponent(courseName)}`;
+    }
+  </script>
+
+</body>
+</html>

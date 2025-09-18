@@ -1,0 +1,79 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #3AAFA9;
+}
+
+
+/* Home Page Styles */
+.navbar {
+  background-color: #2B7A78;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;  
+  gap: 10px;        
+}
+
+.logo-header {
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 8px 16px;   /* tighter pill */
+  color: #000;
+  font-size: 1.8rem;   /* smaller text */
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;       /* space between pills */
+  flex-wrap: wrap; /* wrap if too many links */
+}
+
+.nav-links a {
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 8px 16px;   /* slimmer pills */
+  color: #000;
+  font-size: 1.6rem;     /* compact font */
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #e0f0ff;
+  color: #0066cc;
+}
+
+.hero {
+  background-color: #3AAFA9;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  height: 100vh;
+}
+
+.hero img {
+  max-width: 300px;
+  height: auto;
+  margin-bottom: 30px;
+  border-radius: 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Coding Classes</title>
+  <style>
+        /* registration.css */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:sans-serif;
+        background-color:#3AAFA9 ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 600px;
+        margin-top: 20px;
+      }
+
+      .form-box {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+      }
+
+      .input-group {
+        margin-bottom: 20px;
+      }
+
+      .input-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #555;
+      }
+
+      .input-group input,
+      .input-group select {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+      }
+
+      .input-group input:focus,
+      .input-group select:focus {
+        outline: none;
+        border-color: #7a9cc6;
+        box-shadow: 0 0 5px rgba(122, 156, 198, 0.5);
+      }
+
+      .btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #4b79a1;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      .btn:hover {
+        background-color: #283e51;
+      }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="form-box">
+    <h2>Student Registration</h2>
+    <form method="POST" action="register.php">
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Mobile Number</label>
+        <input type="text" name="mobile" placeholder="Enter your mobile number" required>
+      </div>
+
+      <div class="input-group">
+        <label>Course Interested In</label>
+        <select name="course" required>
+          <option value="">Select a Course</option>
+          <option value="Java">Java</option>
+          <option value="C">C</option>
+          <option value="C++">C++</option>
+          <option value="HTML & CSS">HTML & CSS</option>
+          <option value="Python">Python</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="PHP">PHP</option>
+          <option value="SQL">SQL</option>
+          <option value="Swift">Swift</option>
+          <option value="Cloud Computing">Cloud Computing</option>
+          <option value="Artificial Intelligence">Artificial Intelligence</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Machine Learning">Machine Learning</option>
+          <option value="Blockchain">Blockchain</option>
+          <option value="DevOps">DevOps</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Android Development">Android Development</option>
+          <option value="iOS Development">iOS Development</option>
+        </select>
+      </div>
+
+      <!-- Educational Qualification Added -->
+      <div class="input-group">
+        <label>Educational Qualification</label>
+        <select name="education" required>
+          <option value="">Select your qualification</option>
+          <option value="High School">High School</option>
+          <option value="Undergraduate">Undergraduate</option>
+          <option value="Graduate">Graduate</option>
+          <option value="Post Graduate">Post Graduate</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

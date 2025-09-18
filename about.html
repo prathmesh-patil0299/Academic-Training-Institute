@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academic Training Institute</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #3AAFA9;
+      color: #17252A;
+    }
+    header {
+       background-color: #2B7A78; 
+      color:white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+    header img {
+      position: absolute;
+      left: 20px;
+      top: 15px;
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      background: white;
+    }
+    nav {
+      background-color: #3AAFA9;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    nav button {
+      background-color: #2B7A78;
+      color: white;
+      border: none;
+      margin: 5px;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+    nav button:hover {
+      background-color: #17252A;
+    }
+    section {
+      display: none;
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeIn 0.5s ease-in-out;
+      background-color: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    section.active {
+      display: block;
+    }
+     h2 {
+      color:#010f0f;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 600px) {
+      header img {
+        position: static;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <img src="https://static.vecteezy.com/system/resources/previews/004/909/777/non_2x/coding-logo-design-template-vector.jpg" >
+    <h1>Academic Training Institute</h1>
+  </header>
+
+  <nav>
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('history')">History</button>
+    <button onclick="showSection('achievements')">Achievements</button>
+    <button onclick="showSection('vision')">Vision & Values</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </nav>
+
+  <section id="about" class="active">
+    <h2>About Us</h2>
+    <p>Welcome to Academic Training Institute � your trusted partner in building a strong foundation in programming and software development.</p>
+    <ul>
+      <li><strong>Wide Range of Courses:</strong> From beginner to advanced in Python, Java, C++, JavaScript, and more.</li>
+      <li><strong>Experienced Trainers:</strong> Industry professionals who focus on practical learning.</li>
+      <li><strong>Hands-on Learning:</strong> Real-time coding, live projects, and practical sessions.</li>
+      <li><strong>Flexible Timings:</strong> Weekday and weekend batches.</li>
+      <li><strong>Career Support:</strong> Resume, interview prep, and job placement assistance.</li>
+    </ul>
+    <p>Join us to build confidence and advance your tech career.</p>
+  </section>
+
+  <section id="history">
+    <h2>Our History</h2>
+    <p>Founded in 2010, our journey began with a mission to make programming education accessible and practical.</p>
+    <p>We started with one Python course and grew rapidly to offer Java, C++, Web Development, and Data Structures. By 2015, over 5,000 students had graduated with success.</p>
+    <p>Now, we provide Full-Stack, Mobile App, and Machine Learning courses, blending modern tech with hands-on experience.</p>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements & Goals</h2>
+    <ul>
+      <li>Over 1,000 students trained in diverse technologies.</li>
+      <li>95% success in job placements in top IT companies.</li>
+      <li>Organized coding workshops, challenges, and tech meetups.</li>
+      <li>High student satisfaction and strong alumni referrals.</li>
+    </ul>
+    <h3>Our Goals</h3>
+    <ul>
+      <li>Make programming easy and practical.</li>
+      <li>Support career growth and confidence through coding.</li>
+      <li>Create a thriving tech learning community.</li>
+    </ul>
+  </section>
+
+  <section id="vision">
+    <h2>Vision & Values</h2>
+    <h3>Our Vision</h3>
+    <p>To empower every learner with the skills and mindset to succeed in technology. We believe in practical, inclusive, and accessible education for all.</p>
+    <h3>Our Values</h3>
+    <ul>
+      <li><strong>Excellence:</strong> Deliver high-quality, practical training.</li>
+      <li><strong>Inclusivity:</strong> Welcome and support every learner.</li>
+      <li><strong>Innovation:</strong> Stay current with tech industry trends.</li>
+      <li><strong>Integrity:</strong> Honest, transparent, and student-focused.</li>
+      <li><strong>Growth:</strong> Continuous improvement in all we do.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> contact@elitetraining.com</p>
+    <p><strong>Phone:</strong> (123) 456-7890</p>
+    <p>Follow us on social media for the latest updates!</p>
+  </section>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('section');
+      sections.forEach(section => section.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

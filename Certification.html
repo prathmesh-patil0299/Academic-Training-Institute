@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Certification Programs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: cadetblue;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #2B7A78;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .buttons button {
+      background-color: white;
+      border: 2px solid #2B7A78;
+      color: #2B7A78;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .buttons button:hover {
+      background-color: #2B7A78;
+      color: white;
+    }
+
+    .section {
+      display: none;
+      padding: 20px;
+      margin: 20px;
+      background-color: cadetblue;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .section li {
+      line-height: 3;
+      font-family: Arial, Helvetica, sans-serif;
+      list-style-type: none;
+    }
+
+    #certifications {
+      display: block;
+    }
+
+    .programs-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .program-card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .program-card:hover {
+      transform: translateY(-5px);
+      background-color: aliceblue;
+    }
+
+    .program-card img {
+      width: 60px;
+      height: 60px;
+    }
+
+    .details {
+      display: none;
+      text-align: left;
+      margin-top: 10px;
+      background-color: #e0f7fa;
+      padding: 10px;
+      border-radius: 6px;
+    }
+    .details li {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    #eligibility, #benefits {
+      color: #ffff;
+    }
+    #benefits, #eligibility {
+      list-style-type: none;
+      font-size: larger;
+    }
+    #text, #E_head {
+      color: black;
+    }
+    #ic {
+      display: flex;
+      text-align: center;
+      max-width: 500px;
+    }
+
+    h3 {
+      color: #17252A;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* New styles for Register link buttons */
+    .register-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background-color: white;
+      color: #2B7A78;
+      border: 2px solid #2B7A78;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s, color 0.3s;
+      cursor: pointer;
+    }
+    .register-btn:hover {
+      background-color: #2B7A78;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Certification Programs</h1>
+    <div class="buttons">
+      <button onclick="showSection('certifications')">Certifications</button>
+      <button onclick="showSection('eligibility')">Eligibility Criteria</button>
+      <button onclick="showSection('benefits')">Benefits</button>
+    </div>
+  </header>
+  <div id="certifications" class="section">
+    <div class="programs-container">
+      <!-- Program Cards -->
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/cloud.png" alt="Cloud" />
+        <h3>Cloud Computing</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>AWS</li>
+            <li>Azure</li>
+            <li>GCP</li>
+            <li>Python</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/artificial-intelligence.png" alt="AI" />
+        <h3>Artificial Intelligence</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Python</li>
+            <li>TensorFlow</li>
+            <li>OpenCV</li>
+            <li>PyTorch</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/data-configuration.png" alt="Data Science" />
+        <h3>Data Science</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>SQL</li>
+            <li>Matplotlib</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://t4.ftcdn.net/jpg/06/28/55/91/360_F_628559175_FIOKZ44SpYEcr9OaPYKAO4ArFL0r6sQA.jpg" alt="Machine Learning" />
+        <h3>Machine Learning</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Python</li>
+            <li>Scikit-Learn</li>
+            <li>Jupyter</li>
+            <li>NumPy</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/blockchain.png" alt="Blockchain" />
+        <h3>Blockchain</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Solidity</li>
+            <li>Ethereum</li>
+            <li>Web3.js</li>
+            <li>Truffle</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/kubernetes.png" alt="DevOps" />
+        <h3>DevOps</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>Jenkins</li>
+            <li>Ansible</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/cyber-security.png" alt="Cybersecurity" />
+        <h3>Cybersecurity</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Python</li>
+            <li>Wireshark</li>
+            <li>Kali Linux</li>
+            <li>Metasploit</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/react-native.png" alt="Web Dev" />
+        <h3>Web Development</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://img.icons8.com/color/96/000000/android-os.png" alt="Android Dev" />
+        <h3>Android Development</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Java</li>
+            <li>Kotlin</li>
+            <li>Firebase</li>
+            <li>XML</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+
+      <div class="program-card" onclick="toggleDetails(this)">
+        <img src="https://cdn-icons-png.flaticon.com/256/919/919833.png" alt="iOS Dev" />
+        <h3>iOS Development</h3>
+        <div class="details">
+          <p><strong>Fees:</strong> 10,000</p>
+          <ul>
+            <li>Swift</li>
+            <li>Xcode</li>
+            <li>UIKit</li>
+            <li>CoreData</li>
+          </ul>
+          <a href="registration.html" class="register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="eligibility" class="section">
+    <div id="ic">
+      <img src="https://cdn0.iconfinder.com/data/icons/miscellaneous-19-mix/168/education_eligibility_fresher_freshman_man_person_qualification-512.png" width="70" height="70" />
+      <h2 id="E_head">Eligibility Criteria</h2>
+    </div>
+    <ul>
+      <li><strong id="text">Cloud Computing:</strong><br /> IT graduates or professionals with basic networking knowledge</li>
+      <li><strong id="text">Artificial Intelligence:</strong><br /> Programming background, preferably Python</li>
+      <li><strong id="text">Data Science:</strong><br /> Familiarity with statistics and basic programming</li>
+      <li><strong id="text">Machine Learning:</strong><br /> Strong math background and Python knowledge</li>
+      <li><strong id="text">Blockchain:</strong><br /> Prior coding experience in any language</li>
+      <li><strong id="text">DevOps:</strong><br /> Understanding of software lifecycle, Linux basics</li>
+      <li><strong id="text">Cybersecurity:</strong><br /> Basic understanding of networks and systems</li>
+      <li><strong id="text">Web Development:</strong><br /> Basic computer and HTML/CSS knowledge</li>
+      <li><strong id="text">Android Development:</strong><br /> Java or Kotlin knowledge recommended</li>
+      <li><strong id="text">iOS Development:</strong><br /> Familiarity with Swift or Objective-C</li>
+    </ul>
+  </div>
+  <div id="benefits" class="section">
+    <div id="ic">
+      <img src="https://cdn-icons-png.freepik.com/256/17512/17512397.png?ga=GA1.1.1033056374.1745163894&semt=ais_hybrid" width="70" height="70" />
+      <h2 id="E_head">Program Benefits</h2>
+    </div>
+    <ul>
+      <li><strong id="text">Cloud Computing:</strong><br /> High demand in cloud-based companies, good salary</li>
+      <li><strong id="text">Artificial Intelligence:</strong><br /> Future-proof career, cutting-edge projects</li>
+      <li><strong id="text">Data Science:</strong><br /> Data-driven decision roles across industries</li>
+      <li><strong id="text">Machine Learning:</strong><br /> In-demand skill for automation and predictions</li>
+      <li><strong id="text">Blockchain:</strong><br /> Career in fintech and decentralized app development</li>
+      <li><strong id="text">DevOps:</strong><br /> Faster deployment cycles, high job growth</li>
+      <li><strong id="text">Cybersecurity:</strong><br /> Protect digital assets, top-paying roles</li>
+      <li><strong id="text">Web Development:</strong><br /> Freelancing and full-time job opportunities</li>
+      <li><strong id="text">Android Development:</strong><br /> Build apps used by millions</li>
+      <li><strong id="text">iOS Development:</strong><br /> Tap into Apple’s premium app ecosystem</li>
+    </ul>
+  </div>
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.section').forEach(section => {
+        section.style.display = 'none';
+      });
+      document.getElementById(sectionId).style.display = 'block';
+    }
+
+    function toggleDetails(card) {
+      const detail = card.querySelector('.details');
+      const open = document.querySelector('.details.show');
+      if (open && open !== detail) {
+        open.classList.remove('show');
+        open.style.display = 'none';
+      }
+      detail.classList.toggle('show');
+      detail.style.display = detail.classList.contains('show') ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
